@@ -1,13 +1,13 @@
-import { createMainAgentHarness } from "../core/main-agent/default-model/harness/defaultHarness";
-import { createRouteRegistry } from "../route";
-import { normalizeAgentInput } from "../shared/input";
+import { createMainAgentHarness } from "../core/main-agent/default-model/harness/defaultHarness.js";
+import { createRouteRegistry } from "../route/index.js";
+import { normalizeAgentInput } from "../shared/input.js";
 import type {
   AgentHarness,
   AgentInput,
   AgentOutput,
   RouteRegistry
-} from "../shared/types";
-import { createWorkerAgentHarness } from "../sub_agent/worker-agent/default-model/harness/defaultHarness";
+} from "../shared/types.js";
+import { createWorkerAgentHarness } from "../sub_agent/worker-agent/default-model/harness/defaultHarness.js";
 
 export interface AgentApp {
   name: string;

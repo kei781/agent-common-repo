@@ -1,5 +1,8 @@
-import { createApp } from "../app/app";
-import type { AgentInput, AgentOutput } from "../shared/types";
+import { resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+import { createApp } from "../app/app.js";
+import type { AgentInput, AgentOutput } from "../shared/types.js";
 
 export async function runInProcessEntrypoint(
   input: string | AgentInput
@@ -14,7 +17,14 @@ async function main(): Promise<void> {
   console.log(JSON.stringify(result, null, 2));
 }
 
-if (require.main === module) {
+function isDirectExecution(metaUrl: string): boolean {
+  return (
+    process.argv[1] !== undefined &&
+    resolve(process.argv[1]) === fileURLToPath(metaUrl)
+  );
+}
+
+if (isDirectExecution(import.meta.url)) {
   void main().catch((error: unknown) => {
     console.error(error);
     process.exitCode = 1;

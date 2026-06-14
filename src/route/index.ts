@@ -1,1 +1,1 @@
-export * from "./modelRoutes";
+export * from "./modelRoutes.js";

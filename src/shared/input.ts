@@ -1,4 +1,4 @@
-import type { AgentInput } from "./types";
+import type { AgentInput } from "./types.js";
 
 export function normalizeAgentInput(input: string | AgentInput): AgentInput {
   const normalized =

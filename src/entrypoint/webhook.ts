@@ -1,5 +1,5 @@
-import { createApp } from "../app/app";
-import type { EntrypointTarget } from "../shared/types";
+import { createApp } from "../app/app.js";
+import type { EntrypointTarget } from "../shared/types.js";
 
 export interface WebhookEntrypointRequest {
   body?: string | Record<string, unknown>;

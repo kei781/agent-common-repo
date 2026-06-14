@@ -1,6 +1,6 @@
-import { normalizeAgentInput } from "../../../shared/input";
-import type { AgentInput, AgentOutput } from "../../../shared/types";
-import { createWorkerAgentHarness } from "../../worker-agent/default-model/harness/defaultHarness";
+import { normalizeAgentInput } from "../../../shared/input.js";
+import type { AgentInput, AgentOutput } from "../../../shared/types.js";
+import { createWorkerAgentHarness } from "../../worker-agent/default-model/harness/defaultHarness.js";
 
 export async function runSubmoduleInProcessEntrypoint(
   input: string | AgentInput

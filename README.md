@@ -4,7 +4,7 @@ TypeScript 기반 에이전트 프로젝트를 빠르게 만들고 확산하기 
 
 ## Runtime
 
-- Node.js: `22.12.0`
+- Node.js: `24.14.0`
 - npm: `10.9.0`
 - Volta: `package.json`의 `volta` 필드로 고정
 

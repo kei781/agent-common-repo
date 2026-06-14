@@ -1,10 +1,10 @@
-import { createRouteRegistry } from "../../../../route";
+import { createRouteRegistry } from "../../../../route/index.js";
 import type {
   AgentCore,
   AgentHarness,
   RouteRegistry
-} from "../../../../shared/types";
-import { createWorkerAgentCore } from "../core";
+} from "../../../../shared/types.js";
+import { createWorkerAgentCore } from "../core.js";
 
 export interface WorkerAgentHarnessOptions {
   core?: AgentCore;

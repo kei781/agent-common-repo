@@ -1,13 +1,13 @@
 import { describe, expect, it } from "vitest";
-import { createApp } from "../src/app/app";
-import { runInProcessEntrypoint } from "../src/entrypoint/in_process";
-import { runMcpEntrypoint } from "../src/entrypoint/mcp";
-import { runWebhookEntrypoint } from "../src/entrypoint/webhook";
+import { createApp } from "../src/app/app.js";
+import { runInProcessEntrypoint } from "../src/entrypoint/in_process.js";
+import { runMcpEntrypoint } from "../src/entrypoint/mcp.js";
+import { runWebhookEntrypoint } from "../src/entrypoint/webhook.js";
 import {
   REQUIRED_STRUCTURE_PATHS,
   flattenAgentStructure
-} from "../src/shared/layout";
-import { runSubmoduleInProcessEntrypoint } from "../src/sub_agent/example-submodule/src/entrypointInProcess";
+} from "../src/shared/layout.js";
+import { runSubmoduleInProcessEntrypoint } from "../src/sub_agent/example-submodule/src/entrypointInProcess.js";
 
 describe("agent common TypeScript structure", () => {
   it("documents every required source boundary with a description", () => {
