@@ -3,7 +3,7 @@ import type {
   ModelRoute,
   RouteCallResult,
   RouteRegistry
-} from "../shared/types";
+} from "../shared/types.js";
 
 const DEFAULT_ROUTE_NAME = "local-model";
 

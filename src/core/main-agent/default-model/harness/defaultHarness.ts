@@ -1,10 +1,10 @@
-import { createRouteRegistry } from "../../../../route";
+import { createRouteRegistry } from "../../../../route/index.js";
 import type {
   AgentCore,
   AgentHarness,
   RouteRegistry
-} from "../../../../shared/types";
-import { createMainAgentCore } from "../core";
+} from "../../../../shared/types.js";
+import { createMainAgentCore } from "../core.js";
 
 export interface MainAgentHarnessOptions {
   core?: AgentCore;

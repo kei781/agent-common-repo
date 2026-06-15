@@ -2,8 +2,19 @@
   "name": "agent-common-repo",
   "version": "0.1.0",
   "description": "A TypeScript starter structure for quickly creating and spreading agent projects with consistent boundaries.",
-  "main": "dist/index.js",
-  "types": "dist/index.d.ts",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./entrypoint/in-process": {
+      "types": "./dist/entrypoint/in_process.d.ts",
+      "import": "./dist/entrypoint/in_process.js"
+    }
+  },
   "packageManager": "npm@10.9.0",
   "repository": {
     "type": "git",
@@ -12,6 +23,7 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "clean": "rimraf dist",
+    "demo": "tsx src/app/app.ts",
     "start:in-process": "tsx src/entrypoint/in_process.ts",
     "test": "vitest run",
     "test:watch": "vitest",
@@ -25,15 +37,15 @@
   ],
   "license": "MIT",
   "engines": {
-    "node": ">=22.12.0",
+    "node": ">=24.14.0",
     "npm": ">=10.9.0"
   },
   "volta": {
-    "node": "22.12.0",
+    "node": "24.14.0",
     "npm": "10.9.0"
   },
   "devDependencies": {
-    "@types/node": "^22.19.21",
+    "@types/node": "^24.13.2",
     "rimraf": "^6.1.3",
     "tsx": "^4.22.4",
     "typescript": "^6.0.3",

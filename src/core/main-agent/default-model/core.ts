@@ -1,4 +1,4 @@
-import type { AgentCore, AgentInput, AgentOutput } from "../../../shared/types";
+import type { AgentCore, AgentInput, AgentOutput } from "../../../shared/types.js";
 
 export function createMainAgentCore(): AgentCore {
   return {
